@@ -1,16 +1,27 @@
-# CIMemories, mapped
+# CIMemories, mapped (moved)
 
-A field-map explainer of **CIMemories: A Compositional Benchmark for Contextual Integrity of Persistent Memory in LLMs** (Mireshghallah, Mangaokar et al., FAIR at Meta, [arXiv:2511.14937](https://arxiv.org/abs/2511.14937); published at ICLR 2026 under the shorter title *CIMemories: A Compositional Benchmark for Contextual Integrity in LLMs*).
+Since December 2026 this site is a set of pointers. The CIMemories pages are now
+["The memory case"](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/bridge.html) on the
+[agentic privacy map](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/): both sites taught the same theory, and this
+benchmark is one case of it. Every old address still works and carries its `#section` along.
 
-Live: https://idvorkin-ai-tools.github.io/cimemories-field-map/
+| Old page | New page | What moved, what was dropped |
+| --- | --- | --- |
+| `bridge.html` | [`guide/bridge.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/bridge.html) | was already a pointer |
+| `composition-explorer.html` | [`explore/composition-explorer.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/explore/composition-explorer.html) | whole page, same section ids |
+| `flow-explorer.html` | [`explore/flow-explorer.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/explore/flow-explorer.html) | whole page, same section ids |
+| `glossary.html` | [`guide/glossary.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/glossary.html) | 25 terms moved; 4 (contextual integrity, information flow, norm, context) were already there; its three quiz questions dropped, the parts ask the same |
+| `index.html` | [`guide/bridge.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/bridge.html) | summary, page list and sources moved; the "Definitions" list is generated |
+| `parts/p01-contextual-integrity.html` | [`concepts/contextual-integrity.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/concepts/contextual-integrity.html) | survey of older tests and "one secret is too easy" moved; the theory, its diagram and the public/private example dropped, all on the new pages already |
+| `parts/p02-memory.html` | [`memory/why-memory.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/why-memory.html) | whole page, same section ids |
+| `parts/p03-dataset.html` | [`memory/dataset.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/dataset.html) | whole page, same section ids |
+| `parts/p04-measuring.html` | [`memory/measuring.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/measuring.html) | whole page, same section ids |
+| `parts/p05-composition.html` | [`memory/composition.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/composition.html) | whole page, same section ids |
+| `parts/p06-results.html` | [`memory/results.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/results.html) | whole page, same section ids |
+| `parts/p07-scaling-prompting.html` | [`memory/scaling-prompting.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/scaling-prompting.html) | whole page, same section ids |
+| `parts/p08-limitations.html` | [`memory/limitations.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/memory/limitations.html) | whole page, same section ids |
+| `parts/p09-builders.html` | [`guide/for-builders.html#memory-lessons`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/for-builders.html#memory-lessons) | all seven lessons moved; five readings dropped, already on the new page |
+| `ten-minutes.html` | [`guide/bridge.html`](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/bridge.html) | dropped: a retelling of the parts, which carry every fact in it |
 
-- `index.html` — the spine: four arcs, nine part pages
-- `parts/` — one page per major section of the paper
-- `glossary.html`, `ten-minutes.html` — terms, and the whole paper on one page
-- `flow-explorer.html` — explorable: one information flow, its five parameters as controls, the deciding norm highlighted; then a label-it-yourself browser over a sample of the public release (`data/pairs.json`)
-- `composition-explorer.html` — explorable: how per-message leak rates compound over tasks and samples, against the paper's Figure 2 points and Table 1
-- `bridge.html` — a pointer (keeping the old URL and anchors) to the bridge page, which now lives only on the [agentic privacy map](https://idvorkin-ai-tools.github.io/agentic-privacy-field-map/guide/bridge.html)
-- `widgets/`, `lab/`, `tools/tests/` — the p06 model scatter, its maths, and a `node --test` check of that maths against the page
-- `paper.css` — shared dark theme
-
-Original explanation written against arXiv v1 and checked against the ICLR 2026 camera-ready (2026-10-26); numbers are quoted from the paper with their table or figure. The paper is © its authors. Code and data: [facebookresearch/CIMemories](https://github.com/facebookresearch/CIMemories). `data/pairs.json` is a small sample of the public [facebook/CIMemories](https://huggingface.co/datasets/facebook/CIMemories) release (synthetic profiles; CC BY-NC 4.0), reproduced with attribution; the release carries no per-pair labels.
+The old pages are in this repo's history, at commit `2f0c639`. `img/` stays because other sites may
+show the picture.
